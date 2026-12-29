@@ -1,0 +1,17 @@
+name: Bug report
+description: A check is wrong, missing, or crashes
+labels: [bug]
+body:
+  - type: textarea
+    id: scripts
+    attributes:
+      label: Build scripts (redact real App/Depot IDs if you prefer)
+      description: The app_build and depot_build VDF contents, and the content folder layout.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+    validations:
+      required: true

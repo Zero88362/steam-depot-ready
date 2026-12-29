@@ -1,0 +1,11 @@
+name: Feature request
+description: A SteamPipe mistake this tool should catch
+labels: [enhancement]
+body:
+  - type: textarea
+    id: mistake
+    attributes:
+      label: The mistake and how it bites
+      description: Link the official Steamworks documentation if the rule comes from there.
+    validations:
+      required: true
